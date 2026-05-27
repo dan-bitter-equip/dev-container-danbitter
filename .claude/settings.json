@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "deny": ["Read(./.env)", "Read(./.env.*)", "Read(**/.env)"]
+  },
+  "awsAuthRefresh": "aws sso login --profile equip-nonprod --use-device-code",
+  "env": {
+    "CLAUDE_CODE_USE_BEDROCK": "1",
+    "AWS_REGION": "us-west-2",
+    "AWS_PROFILE": "equip-nonprod",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "us.anthropic.claude-haiku-4-5-20251001-v1:0"
+  },
+  "files.exclude": {
+    "**/.env*": true,
+    "**/localEnv.yml": true
+  },
+  "search.exclude": {
+    "**/.env*": true,
+    "**/localEnv.yml": true
+  }
+}

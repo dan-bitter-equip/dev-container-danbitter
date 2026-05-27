@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "Bash(find /workspace -name *.png)",
+      "Bash(npx jest:*)",
+      "Bash(npm test:*)",
+      "Bash(find /workspace/front-end/equip-vesta/src/lib/queries -type f -name *.ts)",
+      "Bash(grep -E \"\\\\.\\(ts|tsx\\)$\")",
+      "Bash(npx tsc:*)"
+    ]
+  }
+}
